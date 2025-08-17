@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astralite Tycoon</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; color: white; background: #0a0f14; }
+    
+    /* Header */
+    header {
+      position: absolute; top: 0; left: 0; width: 100%;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 50px; z-index: 10;
+    }
+    header .logo { font-weight: bold; font-size: 1.2em; }
+    header nav a {
+      margin-left: 20px; text-decoration: none; color: white; font-size: 0.95em;
+      transition: 0.3s;
+    }
+    header nav a:hover { color: #29abe2; }
+
+    /* Hero */
+    .hero {
+      height: 100vh; background: url('assets/background1_site_astralite.png') no-repeat center center/cover;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; position: relative;
+    }
+    .hero h1 { font-size: 2.8em; margin-bottom: 10px; }
+    .hero h1 span { color: #ff49c4; }
+    .hero p { margin-bottom: 20px; font-size: 1.2em; }
+    .hero .btn {
+      background: #29abe2; padding: 15px 30px; border-radius: 10px;
+      color: white; text-decoration: none; font-weight: bold; font-size: 1.1em;
+      transition: 0.3s;
+    }
+    .hero .btn:hover { background: #1c7aa7; }
+
+    /* Section présentation */
+    .presentation {
+      background: #0e1318; padding: 80px 20px; display: flex; justify-content: center; align-items: center;
+      gap: 40px; flex-wrap: wrap;
+    }
+    .presentation .text {
+      max-width: 500px; line-height: 1.6;
+    }
+    .presentation .text h2 { margin-bottom: 20px; }
+    .presentation img {
+      max-width: 300px; border-radius: 20px; box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 30px; background: #080c10; color: #999;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="assets/astralite_logo_icon.png" alt="Logo Astralite" style="height:32px; vertical-align:middle; margin-right:8px;">
+      Astralite Tycoon
+    </div>
+
+    <nav>
+      <a href="#download">Téléchargement</a>
+      <a href="#wiki">Wiki</a>
+      <a href="#about">Qui sommes-nous ?</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>La mine n’attend que <span>VOUS</span>.</h1>
+    <p>Téléchargez maintenant</p>
+    <a href="Test_Astralite_tycoon.zip" class="btn">📥 Télécharger</a>
+  </section>
+
+  <!-- Présentation -->
+  <section class="presentation" id="download">
+    <div class="text">
+      <h2>Soyez le seul gérant de votre mine dans <b>Astralite Tycoon</b> !</h2>
+      <p>
+        Creuser, récolter, vendre... C’est tout ? Bien sûr que non !  
+        Gérez vos outils, vos sacs et vos dépenses pour prospérer dans ce monde de requins.  
+        Gravissez les échelons, explorez de nouveaux biomes et atteignez le sommet dans Astralite Tycoon !
+      </p>
+      <a href="AstraliteTycoon.zip" class="btn">📥 Télécharger pour Windows</a>
+    </div>
+    <img src="screenshot.png" alt="Capture du jeu">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Astralite Tycoon — Créé en Python avec Pygame
+  </footer>
+</body>
+</html>
